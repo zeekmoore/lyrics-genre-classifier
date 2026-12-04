@@ -2,7 +2,8 @@
 
 Can you tell a song's genre just from its lyrics? I built a text classifier to find out, using 28,000+ songs across seven genres.
 
-**Course:** IST 736 Text Mining, Syracuse University · **Solo project**
+**Course:** IST 736 Text Mining, Syracuse University  
+**Role:** Solo project  
 **Tools:** Python, Google Colab, pandas, scikit-learn, matplotlib, seaborn, wordcloud
 
 ---
@@ -44,7 +45,7 @@ Pop outnumbers hip hop about 8 to 1. That imbalance shaped most of my decisions.
 | SVM, balanced + bigrams | 0.34 | 0.35 | 0.54 |
 | **SVM, balanced, tuned (C=0.1)** | **0.37** | **0.37** | **0.70** |
 
-![Confusion matrix](images/confusion_matrix.png)
+![Confusion matrix](confusion_matrix.png)
 
 **What stood out:**
 
@@ -53,7 +54,7 @@ Pop outnumbers hip hop about 8 to 1. That imbalance shaped most of my decisions.
 - **Country was the model's "default guess."** It was predicted 265 more times than it actually appeared, pulling in pop and blues songs.
 - **Bigrams helped hip hop the most**, suggesting two-word phrases capture style that single words miss.
 
-![Word clouds](images/wordclouds_hiphop_country.png)
+![Word clouds](wordclouds_hiphop_country.png)
 
 **Looking past the numbers:** once profanity was filtered out of the word clouds, hip hop's most common words ("come," "know," "cause," "time") looked a lot like country's. That suggests hip hop stands out mostly because of its slang and profanity.
 
@@ -73,7 +74,7 @@ Lyrics carry real but limited signal about genre. A lyrics model can't replace a
 
 | File | What it is |
 |---|---|
-| `notebooks/genre_classifier.ipynb` | Full analysis |
-| `report/final_report.docx` | Written report |
-| `report/final_presentation.pdf` | Slide deck (PDF; recorded video clips not included) |
-| `images/` | Charts used above |
+| `genre_classifier.ipynb` | Full analysis |
+| `final_report.docx` | Written report |
+| `final_presentation.pdf` | Slide deck (PDF; recorded video clips not included) |
+| `` | Charts used above |
